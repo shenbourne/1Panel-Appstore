@@ -1,0 +1,38 @@
+name: Inspect upstream version metadata
+on:
+  push:
+    branches: [fix/upstream-version-series]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: regclient/actions/regctl-installer@1516fd3e2a1a415d6617e139f0b07a490db3bd9c
+        with:
+          release: v0.8.3
+      - name: Read public image labels and version tags
+        shell: bash
+        run: |
+          python - <<'PY'
+          import subprocess,json,re,pathlib
+          refs = sorted({v['source'] for a in json.loads(pathlib.Path('.github/image-state.json').read_text())['apps'].values() for v in a['images'].values()})
+          for ref in refs:
+              repo = ref.rsplit(':',1)[0] if ':' in ref.rsplit('/',1)[-1] else ref
+              result = {'image':ref}
+              try:
+                  tags=subprocess.check_output(['regctl','tag','ls',repo],text=True,timeout=90).splitlines()
+                  stable=[t for t in tags if re.fullmatch(r'v?\d+\.\d+\.\d+',t)]
+                  result['version_tags']=sorted(stable,key=lambda t:tuple(map(int,t.lstrip('v').split('.'))))[-8:]
+                  result['other_tags']=tags[-8:] if not stable else []
+              except Exception as e:
+                  result['tags_error']=str(e)
+              try:
+                  config=json.loads(subprocess.check_output(['regctl','image','inspect',ref,'--platform','linux/amd64'],text=True,timeout=90))
+                  labels=config.get('config',{}).get('Labels',{})
+                  result['version_labels']={k:v for k,v in labels.items() if 'version' in k.lower() or 'revision' in k.lower()}
+              except Exception as e:
+                  result['inspect_error']=str(e)
+              print('VERSION_AUDIT '+json.dumps(result),flush=True)
+          PY
