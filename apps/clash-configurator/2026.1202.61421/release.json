@@ -1,0 +1,17 @@
+{
+  "fingerprint": "956e7f31a2d5c5f43157363c613230b061d41063c801881644da451a2ca5b6ad",
+  "images": {
+    "clash-configurator": {
+      "digest": "sha256:c5384a1c05416da5d1b65b757ded754055b16dee3a29a2f1f125ca89a8fe42b2",
+      "image": "shenbourne/clash-configurator@sha256:c5384a1c05416da5d1b65b757ded754055b16dee3a29a2f1f125ca89a8fe42b2",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "source": "shenbourne/clash-configurator:latest",
+      "tag": "latest"
+    }
+  },
+  "published_at": "2026-12-02T06:14:21.985159+00:00",
+  "template_sha256": "d0d27383c4de4e838b913784e3b6f834f175c32f1bfca1745f7eaa3ab920bc17",
+  "version": "2026.1202.61421"
+}

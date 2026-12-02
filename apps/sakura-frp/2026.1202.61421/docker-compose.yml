@@ -1,0 +1,11 @@
+services:
+  launcher:
+    restart: always
+    pull_policy: always
+    container_name: ${CONTAINER_NAME}
+    image: natfrp.com/launcher@sha256:1824e2d51153745f328f43d05fd869dc7fdc8612c8202ef7ec891c5237ed0daf
+    ports:
+    - ${PANEL_APP_PORT_HTTP}:7102
+    network_mode: host
+    labels:
+      createdBy: Apps

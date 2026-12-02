@@ -1,0 +1,190 @@
+{
+  "apps": {
+    "clash-configurator": {
+      "fingerprint": "956e7f31a2d5c5f43157363c613230b061d41063c801881644da451a2ca5b6ad",
+      "images": {
+        "clash-configurator": {
+          "digest": "sha256:c5384a1c05416da5d1b65b757ded754055b16dee3a29a2f1f125ca89a8fe42b2",
+          "image": "shenbourne/clash-configurator@sha256:c5384a1c05416da5d1b65b757ded754055b16dee3a29a2f1f125ca89a8fe42b2",
+          "platforms": [
+            "linux/amd64"
+          ],
+          "source": "shenbourne/clash-configurator:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "d0d27383c4de4e838b913784e3b6f834f175c32f1bfca1745f7eaa3ab920bc17",
+      "version": "2026.1202.61421"
+    },
+    "clash-meta": {
+      "fingerprint": "ef82921f6e65999fe36933a1f7defe38de444055e613abf1e4dfaf269a97cea6",
+      "images": {
+        "mihomo": {
+          "digest": "sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
+          "image": "metacubex/mihomo:v1.19.34@sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
+          "platforms": [
+            "linux/386",
+            "linux/amd64",
+            "linux/arm",
+            "linux/arm64"
+          ],
+          "source": "metacubex/mihomo:v1.19.31",
+          "tag": "v1.19.34"
+        },
+        "web": {
+          "digest": "sha256:7f8673591f9b3a0fd546fa104b7381e387c9b5b35e92d977feff2368418e2f79",
+          "image": "ghcr.io/metacubex/metacubexd:v1.278.1@sha256:7f8673591f9b3a0fd546fa104b7381e387c9b5b35e92d977feff2368418e2f79",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "ghcr.io/metacubex/metacubexd:v1.273.1",
+          "tag": "v1.278.1"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "0b25efde8d7dc216d5560fc14b8b5b0db1851c014f728bc37dc4ee8473d32084",
+      "version": "2026.1202.61421"
+    },
+    "docker-proxy": {
+      "fingerprint": "ce6067a3ba4ff6e7b41be14961bb31364cdb5b5ee792bb9e0083f9cdcdc83342",
+      "images": {
+        "go-proxy": {
+          "digest": "sha256:c4da7cd855d3b6a1709deb06adf3134e8e223e4a0f43cf6b94a603b788147efb",
+          "image": "dqzboy/registry@sha256:c4da7cd855d3b6a1709deb06adf3134e8e223e4a0f43cf6b94a603b788147efb",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "dqzboy/registry:latest",
+          "tag": "latest"
+        },
+        "hubcmd-ui": {
+          "digest": "sha256:9588c17ca22613196c0c532163fa78a4e66555177f4eb88d81a8753042d786ec",
+          "image": "dqzboy/hubcmd-ui@sha256:9588c17ca22613196c0c532163fa78a4e66555177f4eb88d81a8753042d786ec",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "dqzboy/hubcmd-ui:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "bc3195d1d151f90a5a2d438f174f2d9d27477ce11422575e36f18917fd2cc2f6",
+      "version": "2026.1202.61421"
+    },
+    "magpie": {
+      "fingerprint": "259f670d602bd06b8e500edf88c24a88a3af2859221a8f1c13352a130c8fead3",
+      "images": {
+        "magpie": {
+          "digest": "sha256:854133c1ffe1487c0e152c1a7cbc924799f95617fb28bb72e094c01910036d94",
+          "image": "ghcr.io/yetone/magpie@sha256:854133c1ffe1487c0e152c1a7cbc924799f95617fb28bb72e094c01910036d94",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "ghcr.io/yetone/magpie:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "6f242084c582a5b1b981b209d99a251c203b919f31521125487da867306eba71",
+      "version": "2026.1202.61421"
+    },
+    "mineru": {
+      "fingerprint": "f5e6c38cccdca6b0b356af52febfca0bffd62ab877aa58e82151785f5af3524f",
+      "images": {
+        "mineru": {
+          "digest": "sha256:df8535167794a0a6ca30e66f9f4816daf1686e2158b5e33340e3fb0b8d13be90",
+          "image": "windoze/mineru@sha256:df8535167794a0a6ca30e66f9f4816daf1686e2158b5e33340e3fb0b8d13be90",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "windoze/mineru:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "1dcec45fe46141d1d2092ff2c5934aed8d64c4cebd4a192d386ce7be041922e6",
+      "version": "2026.1202.61421"
+    },
+    "nav-site": {
+      "fingerprint": "c006e8fb31baef6b4eb54d10b7326974f410f3c48a20c4dfe6ea14051925c37a",
+      "images": {
+        "nav-site": {
+          "digest": "sha256:edf6e0c2c48e7fc306ce9341dd385c889d3da3eded73a09c9751f17e93f32d09",
+          "image": "shenbourne/nav-site@sha256:edf6e0c2c48e7fc306ce9341dd385c889d3da3eded73a09c9751f17e93f32d09",
+          "platforms": [
+            "linux/amd64"
+          ],
+          "source": "shenbourne/nav-site:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "d88926ca7b4d76f34c01dc5b8d6039647c397ff3cc0e981b50d96f7ae280e4ee",
+      "version": "2026.1202.61421"
+    },
+    "radicale": {
+      "fingerprint": "a8e46dcb3a47d111769b5c1799f5bb41d880e040ba36518d43bd25f0a414c1ae",
+      "images": {
+        "radicale": {
+          "digest": "sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
+          "image": "ghcr.io/kozea/radicale@sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm",
+            "linux/arm64"
+          ],
+          "source": "ghcr.io/kozea/radicale:stable",
+          "tag": "stable"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "8afc66a9ff13f470955ab10ce13fdfa10b3f66d6b827588a477e471277df9b92",
+      "version": "2026.1202.61421"
+    },
+    "sakura-frp": {
+      "fingerprint": "cfa34c201ca5f980988bce2dcc22c58aee569c4a941a373bb5690ee17f3d72cc",
+      "images": {
+        "launcher": {
+          "digest": "sha256:1824e2d51153745f328f43d05fd869dc7fdc8612c8202ef7ec891c5237ed0daf",
+          "image": "natfrp.com/launcher@sha256:1824e2d51153745f328f43d05fd869dc7fdc8612c8202ef7ec891c5237ed0daf",
+          "platforms": [
+            "linux/386",
+            "linux/amd64",
+            "linux/arm",
+            "linux/arm64"
+          ],
+          "source": "natfrp.com/launcher",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "3c2988e1a7ef7a78dfd045d7338801a1e1cbb3356f3ee4a8244e644d8ef17396",
+      "version": "2026.1202.61421"
+    },
+    "tool-nest": {
+      "fingerprint": "6e6f470f39d46b59f09fbecdda6dcab22335abb22ac442cc7efc7b6768225e70",
+      "images": {
+        "tool-nest": {
+          "digest": "sha256:639d50399a78ebf4ae74cbb5e7b96e78240f11a794dacf80805469582e0dafbd",
+          "image": "shenbourne/tool-nest@sha256:639d50399a78ebf4ae74cbb5e7b96e78240f11a794dacf80805469582e0dafbd",
+          "platforms": [
+            "linux/amd64",
+            "linux/arm64"
+          ],
+          "source": "shenbourne/tool-nest:latest",
+          "tag": "latest"
+        }
+      },
+      "published_at": "2026-12-02T06:14:21.985159+00:00",
+      "template_sha256": "1fc4c3d0947672a425c8a0479ccb97e56a751d5a2d6d31f70297c4d458edaced",
+      "version": "2026.1202.61421"
+    }
+  },
+  "schema": 1
+}
