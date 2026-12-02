@@ -7,3 +7,4 @@ nav-site
 clash-configurator
 tool-nest
 mineru
+flatnas

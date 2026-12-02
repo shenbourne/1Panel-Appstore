@@ -28,3 +28,4 @@ apps:
     legacy_versions: [latest]
   mineru:
     legacy_versions: [latest]
+  flatnas: {}

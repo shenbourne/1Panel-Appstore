@@ -1,0 +1,23 @@
+additionalProperties:
+  formFields:
+    - default: 23000
+      envKey: PANEL_APP_PORT_HTTP
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+      labelZh: Web 访问端口
+      labelEn: Web HTTP port
+      label:
+        zh: Web 访问端口
+        en: Web HTTP port
+    - default: 0.0.0.0
+      envKey: FLATNAS_BIND_IP
+      required: true
+      type: text
+      edit: true
+      labelZh: 主机监听 IPv4 地址
+      labelEn: Host bind IPv4 address
+      label:
+        zh: 主机监听 IPv4 地址
+        en: Host bind IPv4 address

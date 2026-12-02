@@ -1,0 +1,24 @@
+name: FlatNas
+tags:
+  - Tool
+title: NAS 导航页与个人仪表盘
+description: 聚合书签、文件传输、音乐、壁纸及可选 Docker 管理的自托管仪表盘。
+additionalProperties:
+  key: flatnas
+  name: FlatNas
+  tags:
+    - Tool
+  shortDescZh: NAS 导航页与个人仪表盘
+  shortDescEn: Self-hosted NAS dashboard and start page
+  description:
+    zh: 聚合书签、文件传输、音乐、壁纸及可选 Docker 管理的自托管仪表盘。
+    en: A self-hosted dashboard with bookmarks, file transfers, music, wallpapers and optional Docker management.
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  website: https://github.com/Garry-QD/FlatNas
+  github: https://github.com/Garry-QD/FlatNas
+  document: https://github.com/Garry-QD/FlatNas#readme
