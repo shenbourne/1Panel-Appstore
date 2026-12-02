@@ -1,4 +1,4 @@
-"""Publish immutable 1Panel packages from upstream image manifests (no Docker daemon)."""
+"""Publish 1Panel packages by upstream major.minor series (no Docker daemon)."""
 import argparse
 from datetime import datetime, timezone
 import hashlib
@@ -58,7 +58,7 @@ class Registry:
     def resolve(self, image, rule, previous=None):
         repository, source_tag = split_image(image)
         tag = source_tag
-        mode = rule.get("mode", "channel")
+        mode = rule.get("mode", "semver")
         if mode == "semver":
             pattern = re.compile(rule.get("pattern", r"v?\d+\.\d+\.\d+"))
             candidates = [t for t in self.command("tag", "ls", repository).splitlines()
@@ -107,15 +107,22 @@ def template_digest(template, policy, architectures):
     return digest.hexdigest()
 
 
-def release_version(base, now):
-    # Three numeric components, sortable by 1Panel: year, month/day, UTC time.
-    parts = (now.year, int(now.strftime("%m%d")), int(now.strftime("%H%M%S")))
-    existing = [tuple(map(int, p.name.split("."))) for p in base.iterdir()
-                if p.is_dir() and re.fullmatch(r"\d+\.\d+\.\d+", p.name)]
-    if existing and parts <= max(existing):
-        previous = max(existing)
-        parts = (*previous[:2], previous[2] + 1)
-    return ".".join(map(str, parts))
+def release_version(images, primary_service):
+    if primary_service not in images:
+        raise ValueError(f"Primary service is missing: {primary_service}")
+    upstream = version_key(images[primary_service]["tag"])
+    if upstream is None:
+        raise ValueError("The primary image must have a verified x.y.z version tag")
+    return ".".join(map(str, upstream[:2])), ".".join(map(str, upstream))
+
+
+def checked_version_path(base, version):
+    if not re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,2}|latest", version):
+        raise ValueError(f"Unsafe version directory: {version!r}")
+    path = base / version
+    if path.is_symlink() or path.resolve().parent != base.resolve():
+        raise ValueError(f"Version directory escapes application root: {path}")
+    return path
 
 
 def plan_app(root, app, policy, registry, previous, now):
@@ -139,26 +146,46 @@ def plan_app(root, app, policy, registry, previous, now):
             raise ValueError(f"{service}: image does not support declared architectures {sorted(missing)}")
         images[service] = resolved
         spec["image"] = resolved["image"]
+    primary_service = policy.get("primary_service")
+    if not primary_service:
+        if len(images) != 1:
+            raise ValueError("Multi-service applications require primary_service")
+        primary_service = next(iter(images))
+    version, upstream_version = release_version(images, primary_service)
+    target = checked_version_path(base, version)
+    obsolete = [checked_version_path(base, v) for v in policy.get("legacy_versions", [])]
+    # Migrate only the timestamp package recorded by the previous publisher, not arbitrary directories.
+    old_version = previous.get("version", "")
+    if re.fullmatch(r"20\d{2}\.\d{1,4}\.\d{1,6}", old_version):
+        old_path = checked_version_path(base, old_version)
+        if old_path.exists():
+            record = read_json(old_path / "release.json", {})
+            if record.get("fingerprint") != previous.get("fingerprint"):
+                raise ValueError(f"Cannot migrate unrecognized timestamp package: {old_path}")
+            obsolete.append(old_path)
+    obsolete = sorted({p for p in obsolete if p.exists() and p != target})
     fingerprint = hashlib.sha256(json.dumps([template_hash, images], sort_keys=True).encode()).hexdigest()
-    if fingerprint == previous.get("fingerprint"):
-        target = base / previous["version"]
+    if (fingerprint == previous.get("fingerprint") and previous.get("version") == version
+            and not obsolete):
         if not (target / "release.json").is_file():
             raise ValueError(f"Published package is missing: {target}")
         # Detect edits to an existing generated release rather than silently accepting corruption.
         if yaml.safe_load((target / "docker-compose.yml").read_text(encoding="utf-8")) != compose:
             raise ValueError(f"Published Compose differs from release state: {target}")
         return None
-    version = release_version(base, now)
-    release = {"version": version, "published_at": now.isoformat(), "fingerprint": fingerprint,
-               "template_sha256": template_hash, "images": images}
-    return {"app": app, "template": template, "target": base / version,
+    if target.exists():
+        record = read_json(target / "release.json", {})
+        if record.get("schema") != 2 or record.get("version") != version:
+            raise ValueError(f"Refusing to replace an unmanaged version directory: {target}")
+    release = {"schema": 2, "version": version, "upstream_version": upstream_version,
+               "primary_service": primary_service, "published_at": now.isoformat(),
+               "fingerprint": fingerprint, "template_sha256": template_hash, "images": images}
+    return {"app": app, "template": template, "target": target, "obsolete": obsolete,
             "compose": compose, "release": release}
 
 
 def publish(plan):
     target = plan["target"]
-    if target.exists():
-        raise ValueError(f"Refusing to overwrite a published version: {target}")
     # Copy all parameters, mounted config files and hooks as a single complete package.
     with tempfile.TemporaryDirectory(prefix="appstore-release-") as temporary:
         staged = Path(temporary) / "package"
@@ -166,7 +193,14 @@ def publish(plan):
         (staged / "docker-compose.yml").write_text(
             yaml.safe_dump(plan["compose"], sort_keys=False, allow_unicode=True), encoding="utf-8")
         write_json(staged / "release.json", plan["release"])
+        # Only replace the checked, managed x.y package. Removing first drops obsolete template files.
+        checked_version_path(target.parent, target.name)
+        if target.exists():
+            shutil.rmtree(target)
         shutil.copytree(staged, target)
+        for path in plan["obsolete"]:
+            checked_version_path(target.parent, path.name)
+            shutil.rmtree(path)
 
 
 def update_readme(root, app, version):
@@ -187,8 +221,9 @@ def run(root, registry, apply=False, now=None):
         raise ValueError("image-releases.yml must cover exactly the applications in apps.txt")
     state_path = root / ".github/image-state.json"
     state = read_json(state_path, {"schema": 1, "apps": {}})
-    if state.get("schema") != 1:
+    if state.get("schema") not in (1, 2):
         raise ValueError("Unsupported image release state schema")
+    state["schema"] = 2
     report = {"published": [], "unchanged": [], "errors": {}}
     for app, policy in config.items():
         print(f"Checking {app}", flush=True)

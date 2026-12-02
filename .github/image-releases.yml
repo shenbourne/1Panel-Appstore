@@ -1,7 +1,9 @@
-# Moving channels are monitored by manifest digest. Every published image is immutable.
-# Strict semantic version matching excludes prereleases and alternate image variants.
+# Directory version = primary image's x.y; patch and auxiliary updates replace that directory.
+# All current upstream images have verified semantic version tags.
 apps:
   clash-meta:
+    primary_service: mihomo
+    legacy_versions: ['1.19.31']
     services:
       mihomo:
         mode: semver
@@ -9,11 +11,20 @@ apps:
       web:
         mode: semver
         pattern: 'v\d+\.\d+\.\d+'
-  docker-proxy: {}
-  magpie: {}
-  radicale: {}
-  sakura-frp: {}
-  nav-site: {}
-  clash-configurator: {}
-  tool-nest: {}
-  mineru: {}
+  docker-proxy:
+    primary_service: go-proxy
+    legacy_versions: [latest]
+  magpie:
+    legacy_versions: [latest]
+  radicale:
+    legacy_versions: ['3.0.0']
+  sakura-frp:
+    legacy_versions: ['1.0.0']
+  nav-site:
+    legacy_versions: [latest]
+  clash-configurator:
+    legacy_versions: [latest]
+  tool-nest:
+    legacy_versions: [latest]
+  mineru:
+    legacy_versions: [latest]

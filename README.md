@@ -38,7 +38,7 @@
 
 ## 自动发布版本
 
-镜像更新由 [GitHub Actions](https://github.com/shenbourne/1Panel-Appstore/actions/workflows/publish-images.yml) 在云端每小时检测，生成固定镜像摘要的独立版本包，保留旧版本。发布流程无需在个人电脑或 1Panel 主机上运行。应用卡片显示应用包版本；镜像来源版本及摘要记录在对应版本目录的 `release.json` 中。
+镜像更新由 [GitHub Actions](https://github.com/shenbourne/1Panel-Appstore/actions/workflows/publish-images.yml) 在云端每小时检测，应用目录按主镜像的 `x.y` 命名。`1.19.34 → 1.19.35` 持续更新 `1.19/`，`1.20.0` 才新增 `1.20/`。每次更新固定镜像摘要，完整补丁版本记录在 Compose 和 `release.json` 中。发布流程无需在个人电脑或 1Panel 主机上运行。
 
 支持多服务镜像更新、模板变化检测和手动预览。配置位置、版本规则及故障排查见 [云端自动发布说明](docs/auto-publishing.md)。安装端仍按下方方式同步商店。
 

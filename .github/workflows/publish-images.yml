@@ -75,7 +75,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: publish immutable image updates"
+          git commit -m "chore: update upstream application version series"
           # Never force push or rebase generated packages over concurrent maintainer edits.
           git push origin HEAD:main
       - name: Report unavailable or incompatible images
