@@ -1,0 +1,21 @@
+{
+  "fingerprint": "47a454a9b769304c66f8d53f64ce2427b6793c2a57850d382374999b3d9702b0",
+  "images": {
+    "tool-nest": {
+      "digest": "sha256:639d50399a78ebf4ae74cbb5e7b96e78240f11a794dacf80805469582e0dafbd",
+      "image": "shenbourne/tool-nest:0.1.0@sha256:639d50399a78ebf4ae74cbb5e7b96e78240f11a794dacf80805469582e0dafbd",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "source": "shenbourne/tool-nest:latest",
+      "tag": "0.1.0"
+    }
+  },
+  "primary_service": "tool-nest",
+  "published_at": "2026-12-02T06:32:50.246585+00:00",
+  "schema": 2,
+  "template_sha256": "0c6f0db1fe3e98f5d28a18a06d43d102f91448a6e3a2254b09754e6624f33223",
+  "upstream_version": "0.1.0",
+  "version": "0.1"
+}

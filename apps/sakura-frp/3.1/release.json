@@ -1,0 +1,23 @@
+{
+  "fingerprint": "d9df95dbdf15cf8b77016fd962a815c16a1cde6700170e51e16e1b34ab65ad1e",
+  "images": {
+    "launcher": {
+      "digest": "sha256:1824e2d51153745f328f43d05fd869dc7fdc8612c8202ef7ec891c5237ed0daf",
+      "image": "natfrp.com/launcher:3.1.9@sha256:1824e2d51153745f328f43d05fd869dc7fdc8612c8202ef7ec891c5237ed0daf",
+      "platforms": [
+        "linux/386",
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm64"
+      ],
+      "source": "natfrp.com/launcher",
+      "tag": "3.1.9"
+    }
+  },
+  "primary_service": "launcher",
+  "published_at": "2026-12-02T06:32:50.246585+00:00",
+  "schema": 2,
+  "template_sha256": "b2cb1dc13555e0dfaf491c5793597bac5e1e6633ca8d6320c811c992ba046aeb",
+  "upstream_version": "3.1.9",
+  "version": "3.1"
+}

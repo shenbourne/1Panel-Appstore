@@ -1,0 +1,31 @@
+{
+  "fingerprint": "ae17f86681700d487776b51c1ba0945c1f596bdf7f7a73d56397a6465ccce2fd",
+  "images": {
+    "go-proxy": {
+      "digest": "sha256:315eaa419c7b985fb643c1613ae3c2c75b960d65a3b54f724003fb7932bcf929",
+      "image": "dqzboy/registry:v5.1.9@sha256:315eaa419c7b985fb643c1613ae3c2c75b960d65a3b54f724003fb7932bcf929",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "source": "dqzboy/registry:latest",
+      "tag": "v5.1.9"
+    },
+    "hubcmd-ui": {
+      "digest": "sha256:273dfdf1737a6b85375c348791a6400c64ae1d04f5209cbc4988348ffdf2d5b2",
+      "image": "dqzboy/hubcmd-ui:v5.1.9@sha256:273dfdf1737a6b85375c348791a6400c64ae1d04f5209cbc4988348ffdf2d5b2",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "source": "dqzboy/hubcmd-ui:latest",
+      "tag": "v5.1.9"
+    }
+  },
+  "primary_service": "go-proxy",
+  "published_at": "2026-12-02T06:32:50.246585+00:00",
+  "schema": 2,
+  "template_sha256": "463371249e11e0d2222efced77b9b92a6eb49db65c621c7a8fa2997af390db7c",
+  "upstream_version": "5.1.9",
+  "version": "5.1"
+}

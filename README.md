@@ -20,19 +20,19 @@
 
 <table width="100%">
 <tr>
-<td align="center" valign="top" width="33%"><a href="apps/clash-meta/README.md"><img src="apps/clash-meta/logo.png" height="64" alt="Clash Meta"><br><strong>Clash Meta</strong></a><br>规则代理与流量分流<br>可视化管理节点与分流<br><code>2026.1202.61421</code> · <a href="https://wiki.metacubex.one">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/docker-proxy/README.md"><img src="apps/docker-proxy/logo.png" height="64" alt="Docker Proxy"><br><strong>Docker Proxy</strong></a><br>自建 Docker 镜像加速<br>可视化管理代理与转发<br><code>2026.1202.61421</code> · <a href="https://dqzboy.github.io/docs/">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/magpie/README.md"><img src="apps/magpie/logo.png" height="64" alt="Magpie"><br><strong>Magpie</strong></a><br>统一管理 AI 模型与订阅<br>集中配置网关与模型路由<br><code>2026.1202.61421</code> · <a href="https://usemagpie.ai">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/clash-meta/README.md"><img src="apps/clash-meta/logo.png" height="64" alt="Clash Meta"><br><strong>Clash Meta</strong></a><br>规则代理与流量分流<br>可视化管理节点与分流<br><code>1.19</code> · <a href="https://wiki.metacubex.one">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/docker-proxy/README.md"><img src="apps/docker-proxy/logo.png" height="64" alt="Docker Proxy"><br><strong>Docker Proxy</strong></a><br>自建 Docker 镜像加速<br>可视化管理代理与转发<br><code>5.1</code> · <a href="https://dqzboy.github.io/docs/">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/magpie/README.md"><img src="apps/magpie/logo.png" height="64" alt="Magpie"><br><strong>Magpie</strong></a><br>统一管理 AI 模型与订阅<br>集中配置网关与模型路由<br><code>0.1</code> · <a href="https://usemagpie.ai">官网</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="apps/radicale/README.md"><img src="apps/radicale/logo.png" height="64" alt="Radicale"><br><strong>Radicale</strong></a><br>自托管日历与通讯录<br>支持标准协议与多端同步<br><code>2026.1202.61421</code> · <a href="https://radicale.org/v3.html">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/sakura-frp/README.md"><img src="apps/sakura-frp/logo.png" height="64" alt="Sakura Frp"><br><strong>Sakura Frp</strong></a><br>内网穿透与远程访问<br>通过启动器统一管理隧道<br><code>2026.1202.61421</code> · <a href="https://www.natfrp.com">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/nav-site/README.md"><img src="apps/nav-site/logo.png" height="64" alt="Nav-Site"><br><strong>Nav-Site</strong></a><br>自托管导航与书签管理<br>集中整理常用网站与链接<br><code>2026.1202.61421</code> · <a href="https://github.com/shenbourne/Nav-Site">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/radicale/README.md"><img src="apps/radicale/logo.png" height="64" alt="Radicale"><br><strong>Radicale</strong></a><br>自托管日历与通讯录<br>支持标准协议与多端同步<br><code>3.9</code> · <a href="https://radicale.org/v3.html">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/sakura-frp/README.md"><img src="apps/sakura-frp/logo.png" height="64" alt="Sakura Frp"><br><strong>Sakura Frp</strong></a><br>内网穿透与远程访问<br>通过启动器统一管理隧道<br><code>3.1</code> · <a href="https://www.natfrp.com">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/nav-site/README.md"><img src="apps/nav-site/logo.png" height="64" alt="Nav-Site"><br><strong>Nav-Site</strong></a><br>自托管导航与书签管理<br>集中整理常用网站与链接<br><code>1.4</code> · <a href="https://github.com/shenbourne/Nav-Site">官网</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="apps/clash-configurator/README.md"><img src="apps/clash-configurator/logo.png" height="64" alt="Clash-Configurator"><br><strong>Clash-Configurator</strong></a><br>可视化编辑代理配置<br>管理节点、分组与规则集<br><code>2026.1202.61421</code> · <a href="https://github.com/shenbourne/Clash-Configurator">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/tool-nest/README.md"><img src="apps/tool-nest/logo.png" height="64" alt="Tool-Nest"><br><strong>Tool-Nest</strong></a><br>一站式开发与日常工具<br>处理文本、图片与数据<br><code>2026.1202.61421</code> · <a href="https://github.com/shenbourne/Tool-Nest">官网</a></td>
-<td align="center" valign="top" width="33%"><a href="apps/mineru/README.md"><img src="apps/mineru/logo.png" height="64" alt="MinerU"><br><strong>MinerU</strong></a><br>文档解析与 Markdown 转换<br>提取文字、表格与公式<br><code>2026.1202.61421</code> · <a href="https://mineru.net">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/clash-configurator/README.md"><img src="apps/clash-configurator/logo.png" height="64" alt="Clash-Configurator"><br><strong>Clash-Configurator</strong></a><br>可视化编辑代理配置<br>管理节点、分组与规则集<br><code>1.1</code> · <a href="https://github.com/shenbourne/Clash-Configurator">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/tool-nest/README.md"><img src="apps/tool-nest/logo.png" height="64" alt="Tool-Nest"><br><strong>Tool-Nest</strong></a><br>一站式开发与日常工具<br>处理文本、图片与数据<br><code>0.1</code> · <a href="https://github.com/shenbourne/Tool-Nest">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/mineru/README.md"><img src="apps/mineru/logo.png" height="64" alt="MinerU"><br><strong>MinerU</strong></a><br>文档解析与 Markdown 转换<br>提取文字、表格与公式<br><code>3.4</code> · <a href="https://mineru.net">官网</a></td>
 </tr>
 </table>
 

@@ -1,0 +1,22 @@
+{
+  "fingerprint": "afe87396c3f9da1e154bdfba4cf49fee0556e36fcd5c4551014595fc366e34ab",
+  "images": {
+    "radicale": {
+      "digest": "sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
+      "image": "ghcr.io/kozea/radicale:3.9.2@sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm64"
+      ],
+      "source": "ghcr.io/kozea/radicale:stable",
+      "tag": "3.9.2"
+    }
+  },
+  "primary_service": "radicale",
+  "published_at": "2026-12-02T06:32:50.246585+00:00",
+  "schema": 2,
+  "template_sha256": "6d7926b965376ee0cc8552bb1beda98bdff9337f17e2f95e8c517af72e09cebd",
+  "upstream_version": "3.9.2",
+  "version": "3.9"
+}

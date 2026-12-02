@@ -1,0 +1,21 @@
+{
+  "fingerprint": "7cf5afe71e1ce53654fb7d8ac94394bb0a61796b8844979d6422b457919ecddc",
+  "images": {
+    "mineru": {
+      "digest": "sha256:df8535167794a0a6ca30e66f9f4816daf1686e2158b5e33340e3fb0b8d13be90",
+      "image": "windoze/mineru:v3.4.4@sha256:df8535167794a0a6ca30e66f9f4816daf1686e2158b5e33340e3fb0b8d13be90",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "source": "windoze/mineru:latest",
+      "tag": "v3.4.4"
+    }
+  },
+  "primary_service": "mineru",
+  "published_at": "2026-12-02T06:32:50.246585+00:00",
+  "schema": 2,
+  "template_sha256": "087a7aa6d07aca44792d262084bd17e55d389a23831327bd5d9f398346459d02",
+  "upstream_version": "3.4.4",
+  "version": "3.4"
+}
