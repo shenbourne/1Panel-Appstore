@@ -36,6 +36,12 @@
 </tr>
 </table>
 
+## 自动发布版本
+
+镜像更新由 [GitHub Actions](https://github.com/shenbourne/1Panel-Appstore/actions/workflows/publish-images.yml) 在云端每小时检测，生成固定镜像摘要的独立版本包，保留旧版本。发布流程无需在个人电脑或 1Panel 主机上运行。应用卡片显示应用包版本；镜像来源版本及摘要记录在对应版本目录的 `release.json` 中。
+
+支持多服务镜像更新、模板变化检测和手动预览。配置位置、版本规则及故障排查见 [云端自动发布说明](docs/auto-publishing.md)。安装端仍按下方方式同步商店。
+
 ## 使用前准备
 
 已安装 1Panel、Docker 和 Python 3。默认本地应用目录为 `/opt/1panel/resource/apps/local`，自定义安装路径时请修改脚本中的 `LOCAL_APPS_DIR`。
