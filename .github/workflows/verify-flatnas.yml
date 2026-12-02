@@ -1,0 +1,62 @@
+name: Verify FlatNas upstream image
+on:
+  push:
+    branches: [feat/flatnas]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install PyYAML==6.0.3
+      - uses: regclient/actions/regctl-installer@1516fd3e2a1a415d6617e139f0b07a490db3bd9c
+        with:
+          release: v0.8.3
+      - name: Resolve official stable image and architectures
+        run: |
+          python - <<'PY'
+          import importlib.util,json
+          spec=importlib.util.spec_from_file_location('updater','scripts/update-images.py')
+          m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+          image=m.Registry().resolve('qdnas/flatnas:1.2.6',{'mode':'semver'})
+          print('FLATNAS_IMAGE '+json.dumps(image),flush=True)
+          open('/tmp/flatnas-image','w').write(image['image'])
+          PY
+      - name: Start disposable FlatNas container
+        run: |
+          mkdir -p /tmp/flatnas-test/{data,doc,music,PC,APP}
+          docker run -d --name flatnas-test -p 127.0.0.1:23000:3000 \
+            -e HOST=0.0.0.0 -e PORT=3000 \
+            -v /tmp/flatnas-test/data:/app/server/data \
+            -v /tmp/flatnas-test/doc:/app/server/doc \
+            -v /tmp/flatnas-test/music:/app/server/music \
+            -v /tmp/flatnas-test/PC:/app/server/PC \
+            -v /tmp/flatnas-test/APP:/app/server/APP \
+            -v /var/run/docker.sock:/var/run/docker.sock \
+            "$(cat /tmp/flatnas-image)"
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:23000/ -o /tmp/flatnas-index.html; then
+              break
+            fi
+            sleep 2
+          done
+          test -s /tmp/flatnas-index.html
+          python - <<'PY'
+          import pathlib,json
+          p=pathlib.Path('/tmp/flatnas-test/data')
+          print('FLATNAS_DATA_FILES '+json.dumps([v.name for v in p.iterdir()]),flush=True)
+          assert any(p.iterdir()),'application did not initialize persisted data'
+          text=pathlib.Path('/tmp/flatnas-index.html').read_text()
+          assert '<html' in text.lower(),'root endpoint did not return HTML'
+          print('FLATNAS_HTTP_OK',flush=True)
+          PY
+      - name: Show startup logs
+        if: always()
+        run: docker logs flatnas-test
+      - name: Remove disposable container
+        if: always()
+        run: docker rm -f flatnas-test
