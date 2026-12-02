@@ -1,0 +1,85 @@
+name: Publish image updates
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview updates without publishing"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-images.yml
+      - .github/image-releases.yml
+      - scripts/update-images.py
+      - templates/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-image-updates
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'shenbourne/1Panel-Appstore' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install PyYAML==6.0.3
+      - uses: regclient/actions/regctl-installer@1516fd3e2a1a415d6617e139f0b07a490db3bd9c
+        with:
+          release: v0.8.3
+      - name: Verify release generator and catalog
+        run: |
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+          bash -n scripts/*.sh tests/*.sh
+          bash tests/sync.sh
+      - name: Detect and generate image updates
+        id: update
+        continue-on-error: true
+        env:
+          DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+        run: |
+          if [ "$DRY_RUN" = true ]; then
+            python scripts/update-images.py --report "$RUNNER_TEMP/image-report.json"
+          else
+            python scripts/update-images.py --apply --report "$RUNNER_TEMP/image-report.json"
+          fi
+      - name: Validate generated packages
+        run: python scripts/validate.py
+      - name: Publish valid packages to the catalog
+        if: inputs.dry_run != true
+        run: |
+          git add apps/ README.md
+          if [ -f .github/image-state.json ]; then
+            git add .github/image-state.json
+          fi
+          if git diff --cached --quiet; then
+            echo "No image updates to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: publish immutable image updates"
+          # Never force push or rebase generated packages over concurrent maintainer edits.
+          git push origin HEAD:main
+      - name: Report unavailable or incompatible images
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "Some applications could not be updated. See the run summary and detection logs."
+          exit 1

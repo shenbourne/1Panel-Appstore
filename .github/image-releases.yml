@@ -1,0 +1,19 @@
+# Moving channels are monitored by manifest digest. Every published image is immutable.
+# Strict semantic version matching excludes prereleases and alternate image variants.
+apps:
+  clash-meta:
+    services:
+      mihomo:
+        mode: semver
+        pattern: 'v\d+\.\d+\.\d+'
+      web:
+        mode: semver
+        pattern: 'v\d+\.\d+\.\d+'
+  docker-proxy: {}
+  magpie: {}
+  radicale: {}
+  sakura-frp: {}
+  nav-site: {}
+  clash-configurator: {}
+  tool-nest: {}
+  mineru: {}
