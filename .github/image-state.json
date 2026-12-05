@@ -107,24 +107,24 @@
       "version": "1.2"
     },
     "magpie": {
-      "fingerprint": "1afba5f9eb7281b3258799d0b0675cc4cf0e40469a9082f89bc6009371482749",
+      "fingerprint": "d24934d2cd55e2d21130d55fdfd340dd3452f7a2c88ea36c564c8b7e11221602",
       "images": {
         "magpie": {
-          "digest": "sha256:2330716580a56c73781e1dccdca3aeae68f7570c10a69c2cae75b95d8794136b",
-          "image": "ghcr.io/yetone/magpie:0.1.5717@sha256:2330716580a56c73781e1dccdca3aeae68f7570c10a69c2cae75b95d8794136b",
+          "digest": "sha256:779261b76e4e7df55be6095b632cc78a3c3639235605c18c1cae763a7bb3edf8",
+          "image": "ghcr.io/yetone/magpie:0.1.5762@sha256:779261b76e4e7df55be6095b632cc78a3c3639235605c18c1cae763a7bb3edf8",
           "platforms": [
             "linux/amd64",
             "linux/arm64"
           ],
           "source": "ghcr.io/yetone/magpie:latest",
-          "tag": "0.1.5717"
+          "tag": "0.1.5762"
         }
       },
       "primary_service": "magpie",
-      "published_at": "2026-12-05T07:53:41.940591+00:00",
+      "published_at": "2026-12-05T17:15:35.379622+00:00",
       "schema": 2,
       "template_sha256": "d7c7aac8fe61be848ad57c32ea4aa0d9aeeeadf222f2ddc1d59d10d90ef935d9",
-      "upstream_version": "0.1.5717",
+      "upstream_version": "0.1.5762",
       "version": "0.1"
     },
     "mineru": {
@@ -169,25 +169,25 @@
       "version": "1.4"
     },
     "radicale": {
-      "fingerprint": "afe87396c3f9da1e154bdfba4cf49fee0556e36fcd5c4551014595fc366e34ab",
+      "fingerprint": "07d47657cb696468092adadf10b80b62191f83c18e243ef21e13691677a834ec",
       "images": {
         "radicale": {
-          "digest": "sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
-          "image": "ghcr.io/kozea/radicale:3.9.2@sha256:c74545ef669a3166646ec13438a31b5d0bfff198d8ba7ecd214c0a5f40f03fb4",
+          "digest": "sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
+          "image": "ghcr.io/kozea/radicale:3.9.3@sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
           "platforms": [
             "linux/amd64",
             "linux/arm",
             "linux/arm64"
           ],
           "source": "ghcr.io/kozea/radicale:stable",
-          "tag": "3.9.2"
+          "tag": "3.9.3"
         }
       },
       "primary_service": "radicale",
-      "published_at": "2026-12-02T06:32:50.246585+00:00",
+      "published_at": "2026-12-05T17:15:35.379622+00:00",
       "schema": 2,
       "template_sha256": "6d7926b965376ee0cc8552bb1beda98bdff9337f17e2f95e8c517af72e09cebd",
-      "upstream_version": "3.9.2",
+      "upstream_version": "3.9.3",
       "version": "3.9"
     },
     "sakura-frp": {
