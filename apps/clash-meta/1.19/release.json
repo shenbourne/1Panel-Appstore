@@ -1,5 +1,5 @@
 {
-  "fingerprint": "4e793bfbec74b6d01cfd9f1e2a6ad68c61e216d3d1b2d8a3b0cc944ae130d6eb",
+  "fingerprint": "4de7c21d9e3aa2a71192c790e30bc50c1aa186299236e45c787427b37e2da271",
   "images": {
     "mihomo": {
       "digest": "sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
@@ -14,18 +14,18 @@
       "tag": "v1.19.34"
     },
     "web": {
-      "digest": "sha256:5b6cf656e61d863b209e7b460b51464a110ad4e3d50b97d6ab1e63006e263230",
-      "image": "ghcr.io/metacubex/metacubexd:v1.279.1@sha256:5b6cf656e61d863b209e7b460b51464a110ad4e3d50b97d6ab1e63006e263230",
+      "digest": "sha256:107490c4888f0ce9a3303923db11b0d999313dddb14664f655a4942bd71f9cb3",
+      "image": "ghcr.io/metacubex/metacubexd:v1.280.1@sha256:107490c4888f0ce9a3303923db11b0d999313dddb14664f655a4942bd71f9cb3",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
       ],
       "source": "ghcr.io/metacubex/metacubexd:v1.273.1",
-      "tag": "v1.279.1"
+      "tag": "v1.280.1"
     }
   },
   "primary_service": "mihomo",
-  "published_at": "2026-12-11T03:33:44.370713+00:00",
+  "published_at": "2026-12-11T20:58:27.999153+00:00",
   "schema": 2,
   "template_sha256": "d11bec2e06fe5d790817d9b3b5b82945ed63b1826a69bf2124b36d936b59eb0b",
   "upstream_version": "1.19.34",
