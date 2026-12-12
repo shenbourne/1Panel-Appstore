@@ -1,0 +1,23 @@
+services:
+  flatnas:
+    image: qdnas/flatnas:v2.0.0@sha256:52bd18916dc59d9b396dd683472f67b01ee044c53285d082a5a120be56e0fe4e
+    container_name: ${CONTAINER_NAME}
+    restart: unless-stopped
+    ports:
+    - ${FLATNAS_BIND_IP}:${PANEL_APP_PORT_HTTP}:3000
+    environment:
+      HOST: 0.0.0.0
+      PORT: '3000'
+    volumes:
+    - ./data:/app/server/data
+    - ./doc:/app/server/doc
+    - ./music:/app/server/music
+    - ./PC:/app/server/PC
+    - ./APP:/app/server/APP
+    networks:
+    - 1panel-network
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

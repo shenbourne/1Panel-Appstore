@@ -1,0 +1,22 @@
+{
+  "fingerprint": "265ba5c176b4e38f785773b21b7ae3ee2933fb8534f5888b81baf58ee7f922d9",
+  "images": {
+    "flatnas": {
+      "digest": "sha256:52bd18916dc59d9b396dd683472f67b01ee044c53285d082a5a120be56e0fe4e",
+      "image": "qdnas/flatnas:v2.0.0@sha256:52bd18916dc59d9b396dd683472f67b01ee044c53285d082a5a120be56e0fe4e",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm64"
+      ],
+      "source": "qdnas/flatnas:1.2.6",
+      "tag": "v2.0.0"
+    }
+  },
+  "primary_service": "flatnas",
+  "published_at": "2026-12-12T11:11:29.187528+00:00",
+  "schema": 2,
+  "template_sha256": "ecc2c7a8c7c6e418c6e4c9efc5e73146870e66f4686da0e1c0c501f0fc961e7a",
+  "upstream_version": "2.0.0",
+  "version": "2.0"
+}

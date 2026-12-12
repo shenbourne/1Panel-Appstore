@@ -35,7 +35,7 @@
 <td align="center" valign="top" width="33%"><a href="apps/mineru/README.md"><img src="apps/mineru/logo.png" height="64" alt="MinerU"><br><strong>MinerU</strong></a><br>文档解析与 Markdown 转换<br>提取文字、表格与公式<br><code>3.4</code> · <a href="https://mineru.net">官网</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="apps/flatnas/README.md"><img src="apps/flatnas/logo.png" height="64" alt="FlatNas"><br><strong>FlatNas</strong></a><br>NAS 导航与个人仪表盘<br>聚合书签、文件和 Docker 管理<br><code>1.2</code> · <a href="https://github.com/Garry-QD/FlatNas">官网</a></td>
+<td align="center" valign="top" width="33%"><a href="apps/flatnas/README.md"><img src="apps/flatnas/logo.png" height="64" alt="FlatNas"><br><strong>FlatNas</strong></a><br>NAS 导航与个人仪表盘<br>聚合书签、文件和 Docker 管理<br><code>2.0</code> · <a href="https://github.com/Garry-QD/FlatNas">官网</a></td>
 </tr>
 </table>
 

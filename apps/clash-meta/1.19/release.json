@@ -1,9 +1,9 @@
 {
-  "fingerprint": "4de7c21d9e3aa2a71192c790e30bc50c1aa186299236e45c787427b37e2da271",
+  "fingerprint": "f517c0c1fad29cc8d6e68e6f276d6ad59b686c844dbccd2dd1892a2b15bedbf7",
   "images": {
     "mihomo": {
-      "digest": "sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
-      "image": "metacubex/mihomo:v1.19.34@sha256:4c2495d705f152897a58eac410350f243835fd01ce2fe44949a571faa824d532",
+      "digest": "sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40",
+      "image": "metacubex/mihomo:v1.19.35@sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40",
       "platforms": [
         "linux/386",
         "linux/amd64",
@@ -11,7 +11,7 @@
         "linux/arm64"
       ],
       "source": "metacubex/mihomo:v1.19.31",
-      "tag": "v1.19.34"
+      "tag": "v1.19.35"
     },
     "web": {
       "digest": "sha256:107490c4888f0ce9a3303923db11b0d999313dddb14664f655a4942bd71f9cb3",
@@ -25,9 +25,9 @@
     }
   },
   "primary_service": "mihomo",
-  "published_at": "2026-12-11T20:58:27.999153+00:00",
+  "published_at": "2026-12-12T11:11:29.187528+00:00",
   "schema": 2,
   "template_sha256": "d11bec2e06fe5d790817d9b3b5b82945ed63b1826a69bf2124b36d936b59eb0b",
-  "upstream_version": "1.19.34",
+  "upstream_version": "1.19.35",
   "version": "1.19"
 }
