@@ -1,6 +1,6 @@
 services:
   magpie:
-    image: ghcr.io/yetone/magpie:0.1.6462@sha256:88665124b3a2173751a6ac31794e4ca0b2a2c5df8aa1c05eed7b3f60d846653a
+    image: ghcr.io/yetone/magpie:0.1.6522@sha256:c22b0dafc29e8d2daa1e72366f74f67e4eefd542aea3a74afb0c1e6977a4e7ad
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     command:
