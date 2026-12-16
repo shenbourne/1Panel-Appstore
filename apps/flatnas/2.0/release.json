@@ -1,22 +1,22 @@
 {
-  "fingerprint": "265ba5c176b4e38f785773b21b7ae3ee2933fb8534f5888b81baf58ee7f922d9",
+  "fingerprint": "63c050a961363addb67f5b17f4cfe2f9cbbea4acac1b0a6e89877efef1137698",
   "images": {
     "flatnas": {
-      "digest": "sha256:52bd18916dc59d9b396dd683472f67b01ee044c53285d082a5a120be56e0fe4e",
-      "image": "qdnas/flatnas:v2.0.0@sha256:52bd18916dc59d9b396dd683472f67b01ee044c53285d082a5a120be56e0fe4e",
+      "digest": "sha256:5c0fe0ba7995a3f8a85ba20bc651f0a9bd222510d73abb14ac6a8f66913a3382",
+      "image": "qdnas/flatnas:v2.0.2@sha256:5c0fe0ba7995a3f8a85ba20bc651f0a9bd222510d73abb14ac6a8f66913a3382",
       "platforms": [
         "linux/amd64",
         "linux/arm",
         "linux/arm64"
       ],
       "source": "qdnas/flatnas:1.2.6",
-      "tag": "v2.0.0"
+      "tag": "v2.0.2"
     }
   },
   "primary_service": "flatnas",
-  "published_at": "2026-12-12T11:11:29.187528+00:00",
+  "published_at": "2026-12-16T01:21:21.432363+00:00",
   "schema": 2,
   "template_sha256": "ecc2c7a8c7c6e418c6e4c9efc5e73146870e66f4686da0e1c0c501f0fc961e7a",
-  "upstream_version": "2.0.0",
+  "upstream_version": "2.0.2",
   "version": "2.0"
 }
