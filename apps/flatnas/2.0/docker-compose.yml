@@ -1,6 +1,6 @@
 services:
   flatnas:
-    image: qdnas/flatnas:v2.0.2@sha256:5c0fe0ba7995a3f8a85ba20bc651f0a9bd222510d73abb14ac6a8f66913a3382
+    image: qdnas/flatnas:v2.0.3@sha256:74946b8ff176aba64bc38f9d88e975756681dbbeda7a2f97be579c1ddda410d5
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     ports:
