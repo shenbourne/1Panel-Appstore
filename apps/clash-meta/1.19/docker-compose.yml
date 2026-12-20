@@ -17,7 +17,7 @@ services:
     labels:
       createdBy: Apps
   web:
-    image: ghcr.io/metacubex/metacubexd:v1.280.2@sha256:98a33088184ff1a72b96fe48438f35010a994d8f2abc388d3c028573ce15a8fc
+    image: ghcr.io/metacubex/metacubexd:v1.280.3@sha256:bd40c41fa0fd1e1401d6dc4814120384f4c5d7c30c19ddb10cb57a125d7b8c23
     container_name: ${CONTAINER_NAME}-web
     restart: always
     networks:
