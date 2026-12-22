@@ -21,7 +21,7 @@
       "version": "1.1"
     },
     "clash-meta": {
-      "fingerprint": "e0f35230f43ef71a740344bd22f1340db34233063d9320c3459fa65a9f86228e",
+      "fingerprint": "7043fd918fbf98cc10f7a2e0552f15ff0051e372c2d59f49764264bc5564de90",
       "images": {
         "mihomo": {
           "digest": "sha256:7f176a7a6d3f7b6a96aef3c3c811962c58e95e2508f30f6d5fc4a1d9f5936c40",
@@ -36,18 +36,18 @@
           "tag": "v1.19.35"
         },
         "web": {
-          "digest": "sha256:f6a96976688201477298fe39fb90431a47c552c05d248d29bc3cba221cd4bd81",
-          "image": "ghcr.io/metacubex/metacubexd:v1.281.0@sha256:f6a96976688201477298fe39fb90431a47c552c05d248d29bc3cba221cd4bd81",
+          "digest": "sha256:b4fe28cf97639521f0a7ae18980e4ad6a455c62c500a4ca22401c6925ed2d2ad",
+          "image": "ghcr.io/metacubex/metacubexd:v1.281.1@sha256:b4fe28cf97639521f0a7ae18980e4ad6a455c62c500a4ca22401c6925ed2d2ad",
           "platforms": [
             "linux/amd64",
             "linux/arm64"
           ],
           "source": "ghcr.io/metacubex/metacubexd:v1.273.1",
-          "tag": "v1.281.0"
+          "tag": "v1.281.1"
         }
       },
       "primary_service": "mihomo",
-      "published_at": "2026-12-21T19:02:45.908787+00:00",
+      "published_at": "2026-12-22T08:59:07.277452+00:00",
       "schema": 2,
       "template_sha256": "d11bec2e06fe5d790817d9b3b5b82945ed63b1826a69bf2124b36d936b59eb0b",
       "upstream_version": "1.19.35",
@@ -107,24 +107,24 @@
       "version": "2.0"
     },
     "magpie": {
-      "fingerprint": "fae647c683c28c1a2297289874b81b428ab3a4df1f8bac3c5c3be819c8d167f2",
+      "fingerprint": "154d77a94cc2fdf83f771fc6ad87f35b4f560abf5c2f782602f002bb97e60ac8",
       "images": {
         "magpie": {
-          "digest": "sha256:c03a87b2ce0d9657bbc004c12b19bf59f88c7727f09fcf6c22f7fd8431eb4a2b",
-          "image": "ghcr.io/yetone/magpie:0.1.7042@sha256:c03a87b2ce0d9657bbc004c12b19bf59f88c7727f09fcf6c22f7fd8431eb4a2b",
+          "digest": "sha256:93381ff522197b7bc48b1df682a3841791208f093b2a17eb06833c12b86d9f01",
+          "image": "ghcr.io/yetone/magpie:0.1.7057@sha256:93381ff522197b7bc48b1df682a3841791208f093b2a17eb06833c12b86d9f01",
           "platforms": [
             "linux/amd64",
             "linux/arm64"
           ],
           "source": "ghcr.io/yetone/magpie:latest",
-          "tag": "0.1.7042"
+          "tag": "0.1.7057"
         }
       },
       "primary_service": "magpie",
-      "published_at": "2026-12-21T19:02:45.908787+00:00",
+      "published_at": "2026-12-22T08:59:07.277452+00:00",
       "schema": 2,
       "template_sha256": "d7c7aac8fe61be848ad57c32ea4aa0d9aeeeadf222f2ddc1d59d10d90ef935d9",
-      "upstream_version": "0.1.7042",
+      "upstream_version": "0.1.7057",
       "version": "0.1"
     },
     "mineru": {
@@ -169,25 +169,25 @@
       "version": "1.4"
     },
     "radicale": {
-      "fingerprint": "07d47657cb696468092adadf10b80b62191f83c18e243ef21e13691677a834ec",
+      "fingerprint": "c0174f3c623d0fe01e2ca1b74d290f678d683cdd4b6759b27ee6c8bff8d4404c",
       "images": {
         "radicale": {
-          "digest": "sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
-          "image": "ghcr.io/kozea/radicale:3.9.3@sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
+          "digest": "sha256:4a257f79ff001850d3b1e94943fc303ef22f24807e2f583289c803ca24c29cff",
+          "image": "ghcr.io/kozea/radicale:3.9.4@sha256:4a257f79ff001850d3b1e94943fc303ef22f24807e2f583289c803ca24c29cff",
           "platforms": [
             "linux/amd64",
             "linux/arm",
             "linux/arm64"
           ],
           "source": "ghcr.io/kozea/radicale:stable",
-          "tag": "3.9.3"
+          "tag": "3.9.4"
         }
       },
       "primary_service": "radicale",
-      "published_at": "2026-12-05T17:15:35.379622+00:00",
+      "published_at": "2026-12-22T08:59:07.277452+00:00",
       "schema": 2,
       "template_sha256": "6d7926b965376ee0cc8552bb1beda98bdff9337f17e2f95e8c517af72e09cebd",
-      "upstream_version": "3.9.3",
+      "upstream_version": "3.9.4",
       "version": "3.9"
     },
     "sakura-frp": {

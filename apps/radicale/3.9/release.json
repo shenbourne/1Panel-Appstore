@@ -1,22 +1,22 @@
 {
-  "fingerprint": "07d47657cb696468092adadf10b80b62191f83c18e243ef21e13691677a834ec",
+  "fingerprint": "c0174f3c623d0fe01e2ca1b74d290f678d683cdd4b6759b27ee6c8bff8d4404c",
   "images": {
     "radicale": {
-      "digest": "sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
-      "image": "ghcr.io/kozea/radicale:3.9.3@sha256:93f3677e53cab716562b33fa377457ffc994f684ef7df3764ec391bc51b42797",
+      "digest": "sha256:4a257f79ff001850d3b1e94943fc303ef22f24807e2f583289c803ca24c29cff",
+      "image": "ghcr.io/kozea/radicale:3.9.4@sha256:4a257f79ff001850d3b1e94943fc303ef22f24807e2f583289c803ca24c29cff",
       "platforms": [
         "linux/amd64",
         "linux/arm",
         "linux/arm64"
       ],
       "source": "ghcr.io/kozea/radicale:stable",
-      "tag": "3.9.3"
+      "tag": "3.9.4"
     }
   },
   "primary_service": "radicale",
-  "published_at": "2026-12-05T17:15:35.379622+00:00",
+  "published_at": "2026-12-22T08:59:07.277452+00:00",
   "schema": 2,
   "template_sha256": "6d7926b965376ee0cc8552bb1beda98bdff9337f17e2f95e8c517af72e09cebd",
-  "upstream_version": "3.9.3",
+  "upstream_version": "3.9.4",
   "version": "3.9"
 }
