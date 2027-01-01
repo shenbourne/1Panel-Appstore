@@ -107,24 +107,24 @@
       "version": "2.0"
     },
     "magpie": {
-      "fingerprint": "23d50259a645da0e71bafde1585a083d45aeb048d5c082f6a3ffa119f86bcf80",
+      "fingerprint": "94e0f222d9e814a8d834586510bc193ab63e78333c1bbf066bfcb6a022c4b852",
       "images": {
         "magpie": {
-          "digest": "sha256:1dfffea83d720e3929df2fed15b43cf78f67214dde4932a144ab7690476338b1",
-          "image": "ghcr.io/yetone/magpie:0.1.8180@sha256:1dfffea83d720e3929df2fed15b43cf78f67214dde4932a144ab7690476338b1",
+          "digest": "sha256:c33bd20bd235e748cf199b040b550e491f4c68b94f8e6c68ff3c5ada50d011b8",
+          "image": "ghcr.io/yetone/magpie:0.1.8185@sha256:c33bd20bd235e748cf199b040b550e491f4c68b94f8e6c68ff3c5ada50d011b8",
           "platforms": [
             "linux/amd64",
             "linux/arm64"
           ],
           "source": "ghcr.io/yetone/magpie:latest",
-          "tag": "0.1.8180"
+          "tag": "0.1.8185"
         }
       },
       "primary_service": "magpie",
-      "published_at": "2027-01-01T00:43:02.348009+00:00",
+      "published_at": "2027-01-01T08:26:46.265922+00:00",
       "schema": 2,
       "template_sha256": "d7c7aac8fe61be848ad57c32ea4aa0d9aeeeadf222f2ddc1d59d10d90ef935d9",
-      "upstream_version": "0.1.8180",
+      "upstream_version": "0.1.8185",
       "version": "0.1"
     },
     "mineru": {
